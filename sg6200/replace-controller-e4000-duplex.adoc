@@ -67,7 +67,7 @@ NOTE: 请勿依靠E系列说明来更换StorageGRID 设备中的控制器、因�
 [[step-2-take-the-controller-offline]]
 == 第2步：使控制器脱机
 
-准备删除故障控制器并使其脱机。您可以使用SANtricity系统管理器执行这些步骤。
+准备卸下出现故障的控制器并使其脱机。您可以使用 SANtricity System Manager 执行这些步骤。
 
 .步骤
 . 确认故障控制器的更换部件号与更换控制器的 FRU 部件号相同。

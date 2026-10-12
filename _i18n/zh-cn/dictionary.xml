@@ -3460,7 +3460,6 @@
   <block id="ac4aec48ca363c61bde0b90a6357d2e0" category="list-text">拆开新控制器的包装，将其放在无静电的平面上。</block>
   <block id="71e69069470b78afcfd4256b5538ddde" category="paragraph">请保存包装材料，以便在运输故障控制器时使用。</block>
   <block id="e5a03effd8c40e9251d96a430d99a606" category="list-text">在替代控制器的背面找到 MAC 地址和 FRU 部件号标签。</block>
-  <block id="e8eb7bc58567e1c605a82158f0f62428" category="list-text">准备删除控制器。您可以使用 SANtricity 系统管理器执行这些步骤。</block>
   <block id="270d6e2086af600326a1899c14eefca1" category="list-text">确认故障控制器的更换部件号与更换控制器的 FRU 部件号相同。</block>
   <block id="3a3cd7aeaa367cf5f0aa0b6e9c59f5d6" category="paragraph">如果控制器出现故障并需要更换，则更换部件号将显示在 Recovery Guru 的 Details 区域中。如果需要手动查找此数字，可以在 * 基础 * 选项卡上查看控制器。</block>
   <block id="96f2b7281e6f62383360de5bc3626f95" category="admonition">*可能无法访问数据&amp;#8212；*如果两个部件号不同，请勿尝试此操作步骤。</block>
@@ -3734,7 +3733,6 @@
   <block id="b2f9b08b9c77fd0d4c43b02ecac55483" category="paragraph">安装替代控制器并验证它是否已重新加入网格。</block>
   <block id="2afc7927e5f45cc2a3ef83b60ea186cd" category="list-text">打开控制器架的电源。</block>
   <block id="944f002f126d9f60a7abfb7abb8b19a6" category="section-title">第1步：准备更换用的控制器</block>
-  <block id="7dc8820948fbd0653bf70cd43dd02d4c" category="paragraph">准备删除故障控制器并使其脱机。</block>
   <block id="eb10eb07d3a38a1d82d1975eb3a3c409" category="list-text">如果您更换的设备已为SED驱动器启用硬件驱动器加密、则必须执行此操作 <block ref="f97e47907b7e5dda63e0ea22475313d7" category="inline-link-macro-rx"></block> 在更换设备首次启动时访问加密驱动器。</block>
   <block id="b01853030b7f0a28704ab7f8c1c35ee8" category="list-text">如果您更换的设备已为SED驱动器启用驱动器加密、则必须执行此操作 <block ref="f97e47907b7e5dda63e0ea22475313d7" category="inline-link-macro-rx"></block> 在更换设备首次启动时访问加密驱动器。</block>
   <block id="f98925abc6cb4377ae64ff1ac4820659" category="paragraph">如果故障控制器包含主机接口卡(HIC)、请将HIC从故障控制器移至更换控制器。</block>
@@ -4792,7 +4790,6 @@
   <block id="4172e18c4b5f5ded61ea837b6d174a70" category="paragraph">如果E4000控制器未以最佳状态运行或出现故障、您可能需要更换它。</block>
   <block id="58bdf6822075a4522e563db052cfb6b5" category="list-text">网格管理器警报指示存储控制器出现故障情况、而网格管理器或SANtricity系统管理器中的恢复专家会指示您更换控制器。</block>
   <block id="6699424a5a659b766310c519be0f253d" category="paragraph">准备更换用的E4000控制器。</block>
-  <block id="360f56d807bee32cc6fcc9d9bfb9b6f5" category="paragraph">准备删除故障控制器并使其脱机。您可以使用SANtricity系统管理器执行这些步骤。</block>
   <block id="fe4869120ffec76b394daa282d99bd5b" category="paragraph">拆下控制器箱。</block>
   <block id="1a2315b8628ae30414325b0eac31bb35" category="paragraph">从受损控制器中取出电池、并在必要时将其安装在更换用的控制器中。</block>
   <block id="29f964bec5ac520e4a2bd92eb3884f71" category="list-text">将电池移至更换用的控制器箱并进行安装：</block>
@@ -5568,7 +5565,6 @@
   <block id="9cb2effa5447f497640162f9043211b9" category="section-title">客户端网络无需 IP 地址即可配置</block>
   <block id="9b21fb91c113bca08c0dafc981fbde3c" category="paragraph">现在您可以启用客户端网络而无需指定 IP 地址。这允许客户端网络在StorageGRID中配置 VLAN 接口，而无需为接口本身提供额外的 IP 地址。请参阅<block ref="eed0824756b778339518fbc737f79ca8" category="inline-link-macro-rx"></block> 。</block>
   <block id="35fbd63802091eabd711a8d6c290ea7e" category="section-title">StorageGRID软件和 Appliance Installer 的版本号已对齐</block>
-  <block id="07df4015289344b98ba5f422f4375357" category="paragraph">对于 StorgeGRID 版本 12.0， StorageGRID Appliance Installer 的版本号与StorageGRID软件的版本相匹配。用户不再需要弄清楚哪些版本可以一起使用。请参阅<block ref="d2475d6316f915c8f13cbc6042a2740a" category="inline-link-macro-rx"></block> 。</block>
   <block id="cc40ed7be5c299ae5a8b275911b0f977" category="paragraph">有关使用StorageGRID设备BMC接口的详细信息现已提供。请参阅<block ref="df528c7928eba5c1226970c2705dfb3a" category="inline-link-macro-rx"></block> 。</block>
   <block id="7fb4dbe99c9c5f63516376b6bf611317" category="sidebar">StorageGRID 12.0 文档</block>
   <block id="ca92eb1bedb20765e52302f985f5f837" category="sidebar">升级驱动器固件（自动重启方式）</block>
@@ -6599,4 +6595,8 @@
   <block id="04d321322c8bed5ea3ecf52d0cc925ff" category="paragraph">请转至<block ref="96bdbd25d3882b5d0b14b10ec28bb02d" category="inline-link-rx"></block>，了解如何配置和使用 StorageGRID 12.1 系统。</block>
   <block id="db37c78d5faa7061d7b5039209b440c1" category="list-text"><block ref="db37c78d5faa7061d7b5039209b440c1" category="inline-link-rx"></block></block>
   <block id="d70a1ab70742f2af598f9acb795fc0f2" category="sidebar">StorageGRID 12.1 文档</block>
+  <block id="773b50832a8313c20ea7f7ec3cb3c5e4" category="paragraph">准备卸下出现故障的控制器并使其脱机。您可以使用 SANtricity System Manager 执行这些步骤。</block>
+  <block id="5e4e9f34966ee54cc6cc4af50cd4835c" category="paragraph">如果 E4000 控制器无法正常工作或出现故障，则可能需要更换。</block>
+  <block id="d23e59635824c5cc5d1b8b63a31f939f" category="paragraph">准备卸下出现故障的控制器并使其脱机。您可以使用 SANtricity System Manager 执行这些步骤。</block>
+  <block id="46d7056058f07da95a8d94d297493eb9" category="paragraph">在 StorageGRID 版本 12.0 中，StorageGRID Appliance Installer 的版本号与 StorageGRID 软件的版本相匹配。用户不再需要弄清楚哪些版本可以协同工作。请参阅 <block ref="d2475d6316f915c8f13cbc6042a2740a" category="inline-link-macro-rx"></block>。</block>
 </blocks>

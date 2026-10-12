@@ -49,7 +49,7 @@ summary: 了解此文档站点中的新增功能。
 [[version-numbers-for-storagegrid-software-and-appliance-installer-aligned]]
 == StorageGRID软件和 Appliance Installer 的版本号已对齐
 
-对于 StorgeGRID 版本 12.0， StorageGRID Appliance Installer 的版本号与StorageGRID软件的版本相匹配。用户不再需要弄清楚哪些版本可以一起使用。请参阅link:./installconfig/verifying-and-upgrading-storagegrid-appliance-installer-version.html["验证并升级 StorageGRID 设备安装程序版本"] 。
+在 StorageGRID 版本 12.0 中，StorageGRID Appliance Installer 的版本号与 StorageGRID 软件的版本相匹配。用户不再需要弄清楚哪些版本可以协同工作。请参阅 link:./installconfig/verifying-and-upgrading-storagegrid-appliance-installer-version.html["验证并升级 StorageGRID 设备安装程序版本"]。
 
 
 
