@@ -3124,13 +3124,10 @@
   <block id="e5d08baeafbbe2f9e8bdd3ff230e6324" category="image-alt">滑动电源输入</block>
   <block id="d90ea8bad7ee11e7e7e7882bac927a7d" category="list-text">向下按压手柄、使其紧靠PSU主体。</block>
   <block id="bcdacc9c697aa590d49c2ccd50117ec0" category="summary">SGF6112存储设备包含12个SSD驱动器。驱动器上的数据受RAID方案保护、该方案使设备能够从任何单个驱动器故障中恢复、而无需从另一个节点复制数据。 </block>
-  <block id="c1832b9873fb3999a76485f6d3a49386" category="paragraph">SGF6112存储设备包含12个SSD驱动器。驱动器上的数据受RAID方案保护、该方案使设备能够从任何单个驱动器故障中恢复、而无需从另一个节点复制数据。</block>
-  <block id="dfde96a3e4b0a76db6bccbc851c15767" category="paragraph">如果在更正初始驱动器故障之前第二个驱动器发生故障、则可能需要从其他节点复制数据以恢复冗余。如果正在使用或过去使用单副本ILM规则、或者其他节点上的故障已影响数据冗余、则此冗余还原可能需要更长时间、并且可能无法完成。因此、如果其中一个GF6112驱动器发生故障、您必须尽快更换它以确保冗余。</block>
   <block id="95852c03bb82f44a0187a86edb20286d" category="inline-link-macro">查看由故障驱动器引起的警报</block>
   <block id="5e4370db5b95d48d61cd9b57a7d77dcf" category="list-text">您已注意到驱动器的左侧LED呈稳定琥珀色或使用网格管理器确认哪个驱动器出现故障 <block ref="b649a3c42eab8e9b9acbcac003c8de8f" category="inline-link-macro-rx"></block>。</block>
   <block id="858c9d82872f5f916706145193da9b68" category="admonition">请参见有关查看状态指示器的信息以验证故障。</block>
   <block id="6d1de5929b6d457ecc26e0c26c95146a" category="list-text">验证驱动器左侧的故障LED是否为琥珀色、或者使用警报中的驱动器插槽ID找到驱动器。</block>
-  <block id="52f5e0bc3859bc5f5e25130b6c7e8881" category="cell">Position</block>
   <block id="6ae50e1c81741ace11991b103b556c0e" category="paragraph">更换后的驱动器会使用工作驱动器中的镜像数据自动重建。驱动器LED最初应闪烁、但一旦系统确定驱动器具有足够的容量且正常工作、此指示灯就会停止闪烁。</block>
   <block id="cfd238f31c00876df93805add562cd91" category="paragraph">您可以使用网格管理器检查重建的状态。</block>
   <block id="09ac38e9a484d4831d14a05ed89222c0" category="list-text">您拥有正确的更换风扇。</block>
@@ -6442,10 +6439,6 @@
   <block id="485a9519c242ba7156f63392f9cb522b" category="doc">更换存储控制器架 (SG6260) 中的电源</block>
   <block id="ca678b87bc51d24ebc1a17d0cecfc5c7" category="summary">SGF6212 存储设备包含 12 个 SSD 驱动器。驱动器上的数据受到 RAID 方案的保护，使设备能够从任何单个驱动器故障中恢复，而无需从另一个节点复制数据。</block>
   <block id="3fd9ec77dafd6c3c3c35db186ef571ad" category="doc">更换 SGF6212 中的驱动器</block>
-  <block id="b396d1482631569b687796a84a10474b" category="paragraph">SGF6212 存储设备包含 12 个 SSD 驱动器。对于作为存储节点运行的 SGF6212，驱动器上的数据受到 RAID 方案的保护，该方案使设备能够从任何单个驱动器故障中恢复，而无需从另一个节点复制数据。对于作为网关节点运行的 SGF6212，单个驱动器故障会导致缓存容量降低。</block>
-  <block id="c53c1eb6323f9412b9dcc001ec21911b" category="paragraph">如果 SGF6212 作为存储节点运行，则在纠正初始驱动器故障之前第二个驱动器的故障可能需要从其他节点复制数据以恢复冗余。如果单拷贝 ILM 规则正在使用或过去使用过，或者数据冗余受到其他节点故障的影响，则冗余恢复可能需要更长时间，并且可能是不可能的。因此，如果其中一个 SGF6212 驱动器出现故障，您必须尽快更换以确保冗余。</block>
-  <block id="82e7ef2fd4f2b6036a591f92c4ee7cd5" category="paragraph">如果 SGF6212 作为网关节点运行，则 SGF6212 中的每个驱动器故障都会导致缓存容量进一步降低。此外，故障驱动器上的任何缓存数据将不再缓存。其他驱动器故障可能会导致操作系统故障，因此必须尽快更换故障驱动器以确保可用性。</block>
-  <block id="b3e2748ac154dc7d7a05575a2d6142ac" category="admonition">如果三个或更多驱动器发生故障，节点可能无法运行 StorageGRID。它将离开网格，重新启动并启动 StorageGRID Appliance Installer，以方便诊断和修复存储问题。</block>
   <block id="aecd6bd645cbbea5e7756d38c00ea3ab" category="list-text">如果 SGF6212 作为存储节点运行，并且多个驱动器出现故障并被更换，则可能会出现警报，指示某些卷需要将数据还原到它们。如果您收到警报，在尝试卷恢复之前，请选择 *Nodes* &gt;<block ref="21f42a4f88dddd2b0d2ffb02368a6a92" prefix=" " category="inline-code"></block> &gt; *Hardware*。在页面的 StorageGRID Appliance 部分，验证存储 RAID 模式是否正常或正在重建。如果状态列出了一个或多个故障驱动器，请在尝试恢复卷之前更正此情况。</block>
   <block id="0e2fc9a2e913da6dbef26b517723d235" category="summary">SGF6212 设备和 SG6200-CN 控制器具有七个冷却风扇。如果其中一个风扇发生故障，您必须尽快更换，以确保设备有适当的冷却。</block>
   <block id="71a16b600f24b043c081ccf11439f8cd" category="doc">更换 SGF6212 或 SG6200-CN (SG6260) 中的风扇</block>
@@ -6599,4 +6592,11 @@
   <block id="5e4e9f34966ee54cc6cc4af50cd4835c" category="paragraph">如果 E4000 控制器无法正常工作或出现故障，则可能需要更换。</block>
   <block id="d23e59635824c5cc5d1b8b63a31f939f" category="paragraph">准备卸下出现故障的控制器并使其脱机。您可以使用 SANtricity System Manager 执行这些步骤。</block>
   <block id="46d7056058f07da95a8d94d297493eb9" category="paragraph">在 StorageGRID 版本 12.0 中，StorageGRID Appliance Installer 的版本号与 StorageGRID 软件的版本相匹配。用户不再需要弄清楚哪些版本可以协同工作。请参阅 <block ref="d2475d6316f915c8f13cbc6042a2740a" category="inline-link-macro-rx"></block>。</block>
+  <block id="aca744a367076d9b31f81ea97068fc3f" category="paragraph">SGF6112 存储设备包含 12 个 SSD 驱动器。对于作为存储节点运行的 SGF6112，驱动器上的数据受到 RAID 方案的保护，该方案使设备能够从任何单个驱动器故障中恢复，而无需从另一个节点复制数据。对于作为网关节点运行的 SGF6112，单个驱动器故障会导致缓存容量降低。</block>
+  <block id="b2a68aee5b97494b0388f0a7caba5a6f" category="paragraph">如果 SGF6112 作为存储节点运行，在纠正初始驱动器故障之前，如果第二个驱动器发生故障，可能需要从其他节点复制数据以恢复冗余。如果正在使用或过去曾使用过单副本 ILM 规则，或者数据冗余受到其他节点故障的影响，则这种冗余恢复可能需要更长的时间，甚至可能无法实现。因此，如果其中一个 SGF6112 驱动器出现故障，您必须尽快将其更换以确保冗余。</block>
+  <block id="25b6e15fae32b0afb4262d2f685237f0" category="paragraph">如果 SGF6112 作为网关节点运行，则 SGF6112 中的每个驱动器故障都会导致缓存容量进一步降低。此外，故障驱动器上的任何缓存数据将不再缓存。其他驱动器故障可能会导致操作系统故障，因此必须尽快更换故障驱动器以确保可用性。</block>
+  <block id="d2a294cf0bf13676d675fa9017a80888" category="paragraph">SGF6212 存储设备包含 12 个 SSD 驱动器。对于作为存储节点运行的 SGF6212，驱动器上的数据受到 RAID 方案的保护，该方案使设备能够从任何单个驱动器故障中恢复，而无需从另一个节点复制数据。对于作为网关节点运行的 SGF6212，单个驱动器故障会导致缓存容量降低。</block>
+  <block id="6b1e2a4b5410878c5559dbdf01cdb2d3" category="paragraph">如果 SGF6212 作为存储节点运行，则在纠正初始驱动器故障之前第二个驱动器发生故障可能需要从其他节点复制数据以恢复冗余。如果单拷贝 ILM 规则正在使用或过去使用过，或者数据冗余受到其他节点故障的影响，则冗余恢复可能需要更长时间，甚至可能无法恢复。因此，如果其中一个 SGF6212 驱动器出现故障，您必须尽快更换以确保冗余。</block>
+  <block id="314d628424e8ca3aaabe9681c6fd352f" category="paragraph">如果 SGF6212 作为网关节点运行，则 SGF6212 中的每个驱动器故障都会导致缓存容量进一步降低。此外，故障驱动器上的任何缓存数据将不再缓存。其他驱动器故障可能会导致操作系统故障，因此必须尽快更换故障驱动器以确保可用性。</block>
+  <block id="0776109bdd233074dc9d43104bb9404d" category="admonition">如果三个或更多驱动器发生故障，节点可能无法运行 StorageGRID。节点将离开网格，重新启动并启动 StorageGRID Appliance Installer，以方便诊断和修复存储问题。</block>
 </blocks>
